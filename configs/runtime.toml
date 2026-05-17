@@ -1,0 +1,37 @@
+[paths]
+cycle_root = "outputs/cycles"
+evaluation_root = "outputs/evaluations"
+report_root = "outputs/reports"
+state_root = "outputs/state"
+log_root = "logs"
+rule_root = ".claude/rules"
+knowledge_root = ".claude/knowledge"
+claude_wrapper = "/home/henglong/claude_code_deepseek_test/run_claude_code_deepseek.sh"
+
+[seeds]
+kissat_sc2024 = "/mnt/solvers/kissat-sc2024"
+kissat_mab_dc = "/mnt/solvers/kissat-mab-dc"
+kissat_mab_binary = "/mnt/solvers/kissat-mab-binary"
+breakid_kissat = "/mnt/solvers/BreakID-Kissat"
+amsat = "/mnt/solvers/AMSAT"
+
+[datasets]
+smoke_cnf_dir = "/mnt/datasets/satlution/smoke/kissat_115"
+verification_cnf_dir = "/mnt/datasets/satlution/verification"
+benchmark_dir = "/mnt/datasets/satlution/benchmarks/sat2024"
+vbs_file = "/mnt/datasets/satlution/vbs/sat2024_vbs.csv"
+
+[tools]
+drat_checker = "third_party/tools/drat-trim/drat-trim"
+
+[iteration]
+max_cycles = 70
+
+[llm]
+api_key = "env:DEEPSEEK_API_KEY"
+planner_model = "deepseek-v4-pro"
+coder_model = "deepseek-v4-pro"
+
+[execution]
+parallel_workers = 60
+timeout_seconds = 5000
